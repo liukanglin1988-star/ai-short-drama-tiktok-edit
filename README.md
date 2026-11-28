@@ -6,9 +6,9 @@
 
 **WorkBuddy** 可以把下面整句话一次发到对话框。当前版本支持从链接安装时，WorkBuddy 会处理下载和安装。出现确认提示时按页面操作。
 
-> 请下载并安装这个 WorkBuddy 技能 https://github.com/liukanglin1988-star/ai-short-drama-tiktok-edit/releases/latest/download/ai-short-drama-tiktok-edit.zip
+> 请下载并安装这个 WorkBuddy 技能 https://raw.githubusercontent.com/liukanglin1988-star/ai-short-drama-tiktok-edit/main/downloads/ai-short-drama-tiktok-edit.zip
 
-也可以[直接下载安装 ZIP](https://github.com/liukanglin1988-star/ai-short-drama-tiktok-edit/releases/latest/download/ai-short-drama-tiktok-edit.zip)，在 WorkBuddy 的「技能」→「添加技能」中上传 ZIP。压缩包已经包含正确命名的 Skill 文件夹，可直接上传。
+也可以[直接下载安装 ZIP](https://raw.githubusercontent.com/liukanglin1988-star/ai-short-drama-tiktok-edit/main/downloads/ai-short-drama-tiktok-edit.zip)，在 WorkBuddy 的「技能」→「添加技能」中上传 ZIP。压缩包已经包含正确命名的 Skill 文件夹，可直接上传。
 
 **Codex** 用户把安装 ZIP 解压，复制完整的 `ai-short-drama-tiktok-edit` 文件夹到 `~/.codex/skills/`。使用自定义 `CODEX_HOME` 时，放到对应的 `skills` 子目录，然后重新打开会话。
 
