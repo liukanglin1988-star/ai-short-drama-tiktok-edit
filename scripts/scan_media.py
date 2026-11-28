@@ -108,7 +108,7 @@ def contact_sheets(info, directory, start, end, step):
     result = run(info["ffmpeg"], [
         "-loglevel", "info", "-threads", "3", "-filter_threads", "1",
         "-protocol_whitelist", "file,pipe", "-ss", f"{start:.6f}", "-i", info["source"],
-        "-map", "0:v:0", "-an", "-sn", "-dn", "-t", f"{length:.6f}",
+        "-map", "0:v:0", "-an", "-sn", "-dn",
         "-vf", f"trim=duration={length:.6f},{filters}",
         "-fps_mode", "vfr", "-q:v", "3", "-start_number", "1", "-n",
         str(directory / "sheet-%02d.jpg"),
