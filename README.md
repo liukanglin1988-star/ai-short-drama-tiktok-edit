@@ -4,14 +4,17 @@
 
 ## 安装
 
-下载仓库 ZIP 或获取源码。解压 GitHub 源码 ZIP 时，把包含 `SKILL.md` 的根文件夹命名为 `ai-short-drama-tiktok-edit`，保留其中的 `references/`。
+**WorkBuddy** 可以把下面整句话一次发到对话框。当前版本支持从链接安装时，WorkBuddy 会处理下载和安装。出现确认提示时按页面操作。
 
-- **WorkBuddy**　打开「技能」，在「添加技能」中上传本地 Skill 文件夹或 ZIP。也可把完整文件夹复制到 `~/.workbuddy/skills/`，然后打开新会话。
-- **Codex**　将完整文件夹复制到 `~/.codex/skills/`。使用自定义 `CODEX_HOME` 时，放到对应的 `skills` 子目录，然后重新打开会话。
+> 请下载并安装这个 WorkBuddy 技能 https://github.com/liukanglin1988-star/ai-short-drama-tiktok-edit/releases/latest/download/ai-short-drama-tiktok-edit.zip
+
+也可以[直接下载安装 ZIP](https://github.com/liukanglin1988-star/ai-short-drama-tiktok-edit/releases/latest/download/ai-short-drama-tiktok-edit.zip)，在 WorkBuddy 的「技能」→「添加技能」中上传 ZIP。压缩包已经包含正确命名的 Skill 文件夹，可直接上传。
+
+**Codex** 用户把安装 ZIP 解压，复制完整的 `ai-short-drama-tiktok-edit` 文件夹到 `~/.codex/skills/`。使用自定义 `CODEX_HOME` 时，放到对应的 `skills` 子目录，然后重新打开会话。
 
 ## 使用
 
-附上原视频、按集拆开的文件或可播放链接，再发送下列任一指令。在同一条消息里写明目标市场、条数、时长或字幕语言。在 WorkBuddy 里也可以直接说「使用 ai-short-drama-tiktok-edit 技能」。
+安装启用后，在 WorkBuddy 把原片或按集拆开的短剧作为消息附件提交，即可让 WorkBuddy 按附件内容匹配技能。默认给 5–6 条中文剪辑方案。若附件还没提交，先按 WorkBuddy 的发送按钮。想指定目标市场、条数、时长、字幕语言或导出 MP4 时，可以和素材一起写一句要求。以下是可选提示示例。
 
 > $ai-short-drama-tiktok-edit 给这部剧做 5–6 条英语区 TikTok 预告的中文剪辑方案。按推荐顺序列出差异，标出每刀的原文件名和时间码。
 
